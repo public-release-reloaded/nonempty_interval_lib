@@ -12,10 +12,10 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "core"
-  "core_unix"
-  "ppx_jane"
-  "dune"      {>= "3.17.0"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "core_unix" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
 ]
 available: arch != "x86_32"
 synopsis: "An Interval_lib.Interval but with empty intervals disallowed."
